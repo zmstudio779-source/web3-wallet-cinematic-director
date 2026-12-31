@@ -3,6 +3,35 @@
 
 Portable AI agent skill for cinematic Web3 wallet videos, based on the Changer+ lifestyle master prompt. Supports any mascot, official logo, verified wallet UI, campaign and separate CapCut subtitles. No API keys or automatic rendering.
 
+## Real Production Showcase — Changer+
+
+**CHANGER+ — A DAY TOGETHER** · Seedance master prompt example · 30s · 16:9 · 1080p target
+
+Follow Linh and a robotic rabbit through a day in Vietnam, demonstrating USDT payments, prepaid mobile top-ups and travel eSIM connectivity.
+
+[Read the complete original Seedance master prompt](references/changer-plus-original.md) · [Production notes](references/production-notes.md)
+
+```mermaid
+flowchart LR
+ A[Character + official logo + UI references] --> B[Full Seedance master prompt]
+ B --> C[Video generation]
+ C --> D[CapCut post-production]
+ D --> E[Final video: pending upload]
+```
+
+**Final video:** Coming soon — the actual rendered MP4 has not yet been supplied for publication. The diagram illustrates the intended workflow, not a verified render result.
+
+| Scene | Story |
+|---|---|
+| Morning | Walk through Vietnam |
+| Breakfast | Character interaction |
+| Payment | USDT wallet demonstration |
+| Mobile top-up | Prepaid credit |
+| Connectivity | Travel eSIM |
+| Ending | Metro selfie |
+
+The linked original prompt is preserved as supplied; resolve its duplicate Image 8 reference before reuse. Third-party reference images are not included. Use authorized official assets.
+
 ## Install
 ```bash
 git clone https://github.com/zmstudio779-source/web3-wallet-cinematic-director.git
