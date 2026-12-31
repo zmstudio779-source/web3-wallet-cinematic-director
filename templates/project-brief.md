@@ -1,0 +1,12 @@
+# Project brief
+- Project / official URL:
+- Goal / audience:
+- Duration / aspect / resolution:
+- Model / language:
+- Mascot and human reference files:
+- Official logo:
+- UI screenshots (one ID per screen):
+- Verified features and sources:
+- Campaign facts and source (optional):
+- Style reference (optional):
+- CTA / constraints:
