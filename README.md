@@ -34,3 +34,113 @@ Tải repo, chạy script phù hợp hoặc gửi câu lệnh cài đặt cho AI
 
 ## License and limitations
 MIT applies to original skill material only; third-party trademarks and materials remain with their respective owners. The Changer+ example is a structural reference, not an endorsement. Verify current product facts and rights before reuse. Subtitle timings are provisional. Installer compatibility across agents and operating systems has not been fully tested.
+
+## Visual production workflow / Quy trình trực quan
+
+```mermaid
+flowchart TD
+ A[Official mascot + logo + UI + campaign] --> B[Reference registry]
+ B --> C[Identity and brand lock]
+ C --> D[Verified product facts]
+ D --> E[Creative concept and dialogue]
+ E --> F[Storyboard and camera]
+ F --> G[Start and end keyframes]
+ G --> H[English master prompt]
+ H --> I[Short test render]
+ I --> J{Quality approved?}
+ J -->|No| G
+ J -->|Yes| K[Full video generation]
+ K --> L[CapCut: original UI, logo, SRT, music]
+ L --> M[Final QC and export]
+```
+
+### 1. Prepare assets / Chuẩn bị ảnh
+| Asset | Purpose |
+|---|---|
+| Mascot front/side/full body | Lock anatomy, colors, proportions |
+| Official PNG/SVG logo | Preserve exact brand; overlay in post if needed |
+| Original app screenshots | One unique reference ID per screen |
+| Campaign poster and rules | Verify dates, rewards, participation |
+| Optional style video | Camera and lighting only, not character identity |
+
+### 2. Choose a video structure / Chọn cấu trúc
+```mermaid
+flowchart LR
+ A[0–4s Hook] --> B[4–8s Emotion] --> C[8–14s Feature 1] --> D[14–20s Feature 2] --> E[20–26s Feature 3] --> F[26–30s Brand ending]
+```
+For a 60-second film, add a 30-second campaign introduction before the lifestyle sequence. Adapt timing and features to the actual project.
+
+### 3. Copy-ready production commands
+**Install through an AI agent**
+```text
+Help me install this skill:
+https://github.com/zmstudio779-source/web3-wallet-cinematic-director
+Read SKILL.md and all required references. Validate installation.
+Wait for my project assets before generating anything.
+```
+
+**Generate a complete production plan**
+```text
+Use web3-wallet-cinematic-director.
+Analyze my uploaded mascot, official logo, UI screenshots and campaign facts.
+Create a 30-second 16:9 cinematic lifestyle commercial.
+Produce an English master prompt, storyboard, start/end keyframe prompts,
+voice dialogue, sound design and separate CapCut SRT.
+Do not render until approved.
+```
+
+**Campaign + lifestyle**
+```text
+Use web3-wallet-cinematic-director.
+Create a 30-second campaign intro followed by a 30-second lifestyle demo.
+Use only supplied official campaign facts and verified product features.
+Connect both segments with a seamless match cut.
+```
+
+**Review and fix**
+```text
+Review my rendered clip against the approved references.
+Identify mascot drift, logo errors, inaccurate UI, dialogue and continuity.
+Provide targeted repair prompts instead of regenerating everything.
+```
+
+### 4. Example: Changer+ lifestyle
+| Time | Scene | Purpose |
+|---|---|---|
+| 00–04 | Morning walk | Introduce characters |
+| 04–08 | Breakfast | Emotional interaction |
+| 08–14 | USDT payment | Show genuine wallet interaction |
+| 14–20 | Mobile top-up | Solve a daily need |
+| 20–26 | Travel eSIM | Restore connectivity |
+| 26–30 | Metro selfie | Brand ending |
+See the [original master prompt](references/changer-plus-original.md). Resolve duplicate image IDs before rendering.
+
+### 5. CapCut post-production
+```mermaid
+flowchart LR
+ A[Rendered clips] --> B[Original UI overlay]
+ B --> C[Official logo]
+ C --> D[Voice and music mix]
+ D --> E[Import separate SRT]
+ E --> F[QC and export]
+```
+Keep subtitles out of generated footage. Import UTF-8 SRT and align to actual dialogue. Preserve screen corners for perspective tracking. Use exact official artwork rather than generated logos. Test audio balance and export at the requested aspect ratio.
+
+### 6. Quality checklist
+- [ ] Mascot identity and proportions consistent
+- [ ] Logo exact and correctly oriented
+- [ ] UI matches original screenshots
+- [ ] No invented balances, transactions or campaign facts
+- [ ] Natural gestures and camera continuity
+- [ ] Correct speaker and dialogue synchronization
+- [ ] SRT aligned to final audio
+- [ ] Music does not overpower speech
+- [ ] Correct duration, aspect ratio and CTA
+
+### 7. Update
+```bash
+git pull origin main
+```
+Back up the installed skill directory before reinstalling; installers intentionally refuse to overwrite existing installations.
+
+The diagrams above are workflow illustrations, not screenshots of an actual agent or rendered video. Mermaid is rendered by GitHub in supported views.
